@@ -1,0 +1,18 @@
+! 27.09.2025 https://www.mydealz.de Filterliste
+mydealz.de/assets/fonts/*
+
+! Spamer
+mydealz.de##.threadListCard-body:has-text(/Veröffentlicht von Barney|Veröffentlicht von SPAR.taner|sVeröffentlicht von peedo_guido|Veröffentlicht von DomeLa|Veröffentlicht von Sparabo_King|Veröffentlicht von uncle/):upward(div)
+! Fake-Produkte
+mydealz.de##.threadListCard-body:has-text(/Whey|Pumpermarkt/i):upward(div)
+! CB, Sparabo, Payback und GzG Spam
+mydealz.de##.threadListCard-body:has-text(/Corporate Benefits|CB|Sparabo|Spar-Abo|GzG|Cashback|Personalisiert/i):upward(div)
+! Händler
+mydealz.de##.threadListCard-body:has-text(/SONGMICS|AliExpress|Banggood|Pumpermarkt|Check24|\bBest Secret\b|Xiaomi|Sony|Galaxy|Huawei|Nothing|Apple|IOs|Vodafone|Telekom|O2|Zalando|PSN|PS4|PS5|Playstation|Steam|Switch|XBOX/i):upward(div)
+! Händler #2
+mydealz.de##.threadListCard-body:has-text(/Burger|BURGERMEISTER|BURGERME|PeterPane/i):upward(div)
+! Auto
+mydealz.de##.threadListCard-body:has-text(/Auto|Leasing|Gewerbeleasing|Privatleasing|Neuwagen|Wallbox|mobile\.de|Audi|BMW|Cupra|Fiat|Ford|Hyundai|Mercedes|Opel|Porsche|Renault|Skoda|Tesla|Volkswagen|Volvo|VW|Xpeng/i):upward(div)
+
+! Negative Votes direkt ausblenden
+mydealz.de##.vote-button--mode-selected.vote-button--mode-down.vote-button--primary.overflow--visible.vote-button:upward(.thread)
