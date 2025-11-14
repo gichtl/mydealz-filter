@@ -2,7 +2,7 @@
 mydealz.de/assets/fonts/*
 
 ! Spamer
-mydealz.de##.threadListCard-body:has-text(/Veröffentlicht von Barney|Veröffentlicht von SPAR.taner|sVeröffentlicht von peedo_guido|Veröffentlicht von DomeLa|Veröffentlicht von Sparabo_King|Veröffentlicht von uncle/):upward(div)
+mydealz.de##.threadListCard-body:has-text(/Veröffentlicht von Barney|Veröffentlicht von SPAR.taner|sVeröffentlicht von peedo_guido|Veröffentlicht von DomeLa|Veröffentlicht von Sparabo_King|Veröffentlicht von GRAPEVINE|Veröffentlicht von uncle/):upward(div)
 ! Fake-Produkte
 mydealz.de##.threadListCard-body:has-text(/Whey|Pumpermarkt/i):upward(div)
 ! CB, Sparabo, Payback und GzG Spam
